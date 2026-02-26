@@ -1,0 +1,17 @@
+{
+  "name": "validacion-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Demo de validación FrontEnd + BackEnd con Express",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
